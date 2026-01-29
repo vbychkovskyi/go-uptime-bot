@@ -1,0 +1,40 @@
+#!/bin/sh
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+*.coverprofile
+*.coverage
+*.cover
+*.pprof
+
+uptime-bot
+
+# Binaries
+bin/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Modules cache (optional)
+pkg/mod/
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+config.yaml
